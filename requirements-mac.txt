@@ -3,7 +3,7 @@
 # (measured on the built-in example, 10 November 2026: 18 of 290 values, all tracing numbers; every decision the same).
 # After changing this file, update the install before a release:  .venv/bin/pip install -r requirements-mac.txt
 # (sh share.sh release refuses while the installed Streamlit differs from the version pinned here).
-streamlit==1.67.0
+streamlit==1.68.0
 pillow==13.0.0
 pandas==2.3.3
 numpy==2.5.4
